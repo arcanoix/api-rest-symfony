@@ -304,7 +304,7 @@
 		"bearer": [
 			{
 				"key": "token",
-				"value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiJ9.eyJpYXQiOjE3MDkzMzM5OTQsImV4cCI6MTcwOTMzNzU5NCwicm9sZXMiOlsiUk9MRV9VU0VSIl0sInVzZXJuYW1lIjoiYXBwQHRlc3QuY29tIn0.A8Mo3Ug--f-D7Llw27S595-GmE_iHR6wBb7s9OvdBX5APpVr6W6i8C8a-TyMHXNBnijAr5zTAAgYQ_oza7jubPEeNo6d2wPvHVPeQEZ6uOyeI_XcGsJDD7lzFuYlYOMBiWMfun0_zmO0C73mEmVpavi970iIA3oyLYWtaThzGAYZjt8X3osCWyfjaZOCBzc2TppwzRaDBPKbqHFWZDdrKcX87pp3keLe_wwctrAVzvC-Bg5BgHFliGSWsyiWs_uVgsr5iumYrQIv0GVNpKBy0yr5I9RlvvoXe2ghMMnY8O3ZGDPSQ6_xpFUUecnnOo52Z8pAAe18BCQQxBQSnk5EoQ",
+				"value": "{{jwt_token}}",
 				"type": "string"
 			}
 		]
