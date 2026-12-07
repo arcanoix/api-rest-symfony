@@ -19,9 +19,11 @@ Dentro de la carpeta public se encuentra la carpeta script llamada **script-data
 
   
 
-1. Se debe verificar que la base de datos este levantada y verificar los parametros de conexión en el archivo .env donde encontraremos el siguiente dato:
+1. Se debe verificar que la base de datos este levantada. El `.env` versionado solo trae placeholders; los valores reales (`DATABASE_URL`, `APP_SECRET` y `JWT_PASSPHRASE`) van en `.env.local`, que no se versiona. Ejemplo:
 
-> DATABASE_URL="mysql://usuario:password@127.0.0.1:3306/api_symfony_test_db"
+> DATABASE_URL="mysql://user:password@127.0.0.1:3306/db_name"
+
+El volcado SQL usa la base `api_symfony_test_db`. Las claves JWT (`config/jwt/*.pem`) se generan en local y no se suben al repositorio.
 
 1. Dentro de la carpeta raiz del proyecto se debe correr php con el siguiente comando: ```symfony server:start``` este comando levantara el proyecto. Debe mostrar en el terminal la siguiente url:
 
@@ -33,6 +35,6 @@ http://127.0.0.1:8000/
 
 Se encuentra en la carpeta public la colleccion del postman para realizar las pruebas. La carpeta se llama postman-collection.
 
-- Se debe primero realizar la autenticacion del usuario para recibir el token para poder realizar las pruebas de cada endpoint agregado al collection. El dato del usuario a logear es: **username:  app@test.com**
+- Se debe primero realizar la autenticacion del usuario para recibir el token para poder realizar las pruebas de cada endpoint agregado al collection. En la colección, el bearer token es la variable `{{jwt_token}}` (no dejes un JWT real en el archivo). El dato del usuario a logear es: **username:  app@test.com**
   **password: 123456789**
 
